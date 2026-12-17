@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: module-qc-analysis-tools
-  version: "2.10.5"
+  version: "2.11.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/module_qc_analysis_tools-${{ version }}.tar.gz
-  sha256: 59e2921f9b08df8021325e4f393731b815726f7d20f30347b6a55b74c01a6e16
+  sha256: cb3f051bdbc9604291f37c3e786a8ca9fb8503d3f832a41c6c318b8711ae1fb1
 
 build:
   number: 0
